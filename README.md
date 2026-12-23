@@ -5,6 +5,10 @@ ESP8266 Controlled four wheeled robot toy with A3080 mouse sensor as a camera
 
 ![Wheelie finished](schematics/robot-finished.jpg)
 
+# Articles
+
+- [ESP8266 Wheelie](https://itohi.com/blog/esp8266-wheelie/)
+
 # How it works
 
 Chinese HBridge driver and ADNS3080 mouse sensor module are connected to Wemos D1 mini
